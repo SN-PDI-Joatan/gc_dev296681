@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element db_object_id="37badd6183003210d1869cc0deaad3df" label="Tipo de Custo" max_length="40" name="x_793608_gestao_0_tipo_de_custo" type="collection">
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
         <element attributes="edge_encryption_enabled=true" label="Descrição" max_length="500" name="descricao" type="string"/>
         <element attributes="edge_encryption_enabled=true" label="Nome" max_length="40" name="nome" type="string"/>
         <element attributes="edge_encryption_enabled=true" choice="1" label="Tipo" max_length="40" name="tipo" type="choice">
-            <choice/>
+            <choice>
+                <element inactive_on_update="false" label="Capex" sequence="0" value="1"/>
+                <element inactive_on_update="false" label="Opex" sequence="1" value="2"/>
+            </choice>
         </element>
     </element>
 </database>

@@ -4,169 +4,267 @@
             <element>number</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-09-17 15:14:54</sys_created_on>
-            <sys_id>6ca7d5e183403610d1869cc0deaad37c</sys_id>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>7a9d0a7d83487210d1869cc0deaad3f8</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-09-17 15:14:54</sys_updated_on>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>assigned_to</element>
+            <element>departamento</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-09-17 15:14:54</sys_created_on>
-            <sys_id>68a7d5e183403610d1869cc0deaad37d</sys_id>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>729d0a7d83487210d1869cc0deaad3f9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-09-17 15:14:54</sys_updated_on>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>cmdb_ci</element>
+            <element>centro_de_custo</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-09-17 15:14:54</sys_created_on>
-            <sys_id>eca7d5e183403610d1869cc0deaad37d</sys_id>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>7a9d0a7d83487210d1869cc0deaad3f9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-09-17 15:14:54</sys_updated_on>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>active</element>
+            <element>origem_financeira</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-09-17 15:14:54</sys_created_on>
-            <sys_id>e8a7d5e183403610d1869cc0deaad37e</sys_id>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>729d0a7d83487210d1869cc0deaad3fa</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-09-17 15:14:54</sys_updated_on>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>capex_opex</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>7a9d0a7d83487210d1869cc0deaad3fa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>demanda</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>729d0a7d83487210d1869cc0deaad3fb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>4</position>
+            <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-09-17 15:14:54</sys_created_on>
-            <sys_id>64a7d5e183403610d1869cc0deaad37e</sys_id>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>7a9d0a7d83487210d1869cc0deaad3fb</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-09-17 15:14:54</sys_updated_on>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>priority</element>
-            <position>5</position>
+            <element>active</element>
+            <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-09-17 15:14:54</sys_created_on>
-            <sys_id>60a7d5e183403610d1869cc0deaad37f</sys_id>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>729d0a7d83487210d1869cc0deaad3fc</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-09-17 15:14:54</sys_updated_on>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>state</element>
-            <position>6</position>
+            <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-09-17 15:14:54</sys_created_on>
-            <sys_id>20a751ad83803610d1869cc0deaad36f</sys_id>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>7a9d0a7d83487210d1869cc0deaad3fc</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-09-17 15:14:54</sys_updated_on>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>parent</element>
-            <position>7</position>
+            <element>priority</element>
+            <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-09-17 15:14:54</sys_created_on>
-            <sys_id>a4a751ad83803610d1869cc0deaad36f</sys_id>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>729d0a7d83487210d1869cc0deaad3fd</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-09-17 15:14:54</sys_updated_on>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_to</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>7a9d0a7d83487210d1869cc0deaad3fd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>nfe</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>729d0a7d83487210d1869cc0deaad3fe</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>pedido</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>7a9d0a7d83487210d1869cc0deaad3fe</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
-            <position>8</position>
+            <position>13</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-09-17 15:14:54</sys_created_on>
-            <sys_id>2ca751ad83803610d1869cc0deaad36f</sys_id>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>729d0a7d83487210d1869cc0deaad3ff</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-09-17 15:14:54</sys_updated_on>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>short_description</element>
-            <position>9</position>
+            <position>14</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-09-17 15:14:54</sys_created_on>
-            <sys_id>a0a751ad83803610d1869cc0deaad370</sys_id>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>7a9d0a7d83487210d1869cc0deaad3ff</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-09-17 15:14:54</sys_updated_on>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>description</element>
-            <position>10</position>
+            <position>15</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-09-17 15:14:54</sys_created_on>
-            <sys_id>28a751ad83803610d1869cc0deaad370</sys_id>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>729d4a7d83487210d1869cc0deaad300</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-09-17 15:14:54</sys_updated_on>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>work_notes</element>
-            <position>11</position>
+            <position>16</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-09-17 15:14:54</sys_created_on>
-            <sys_id>aca751ad83803610d1869cc0deaad370</sys_id>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>7a9d4a7d83487210d1869cc0deaad300</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-09-17 15:14:54</sys_updated_on>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
             <sys_user/>
             <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>comments</element>
+            <position>17</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-18 13:49:11</sys_created_on>
+            <sys_id>729d4a7d83487210d1869cc0deaad301</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-18 13:49:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>activity.xml</element>
+            <position>18</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-18 13:49:12</sys_created_on>
+            <sys_id>7a9d4a7d83487210d1869cc0deaad301</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter display_value="Activities (filtered)">444ea5c6bf310100e628555b3f0739d6</sys_ui_formatter>
+            <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-18 13:49:12</sys_updated_on>
+            <sys_user/>
+            <type>formatter</type>
         </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
             <caption/>
