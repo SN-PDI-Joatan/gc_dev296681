@@ -3,16 +3,16 @@
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-09-18 13:46:14</sys_created_on>
+            <sys_created_on>2025-09-22 15:54:40</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>abec4a3d83487210d1869cc0deaad390</sys_id>
-            <sys_mod_count>0</sys_mod_count>
+            <sys_id>23a013cf83483210d1869cc0deaad37b</sys_id>
+            <sys_mod_count>1</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_793608_gestao_0_requisicao_de_compra" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">17ec4a3d83487210d1869cc0deaad38d</sys_ui_form>
-            <sys_ui_section caption="NULL" display_value="" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">e0a7d5e183403610d1869cc0deaad37b</sys_ui_section>
+            <sys_ui_section caption="Requisição de Compra" display_value="Requisição de Compra" name="x_793608_gestao_0_requisicao_de_compra" sys_domain="global" view="Default view">5fa0df8f83483210d1869cc0deaad367</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-09-18 13:46:14</sys_updated_on>
+            <sys_updated_on>2025-09-22 15:54:40</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>1</position>

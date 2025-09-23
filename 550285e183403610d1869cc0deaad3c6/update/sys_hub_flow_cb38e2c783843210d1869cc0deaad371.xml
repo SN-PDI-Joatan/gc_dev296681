@@ -1,0 +1,1201 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>browserActivatedIn=firefox,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=2797000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Fluxo criado para exemplificar as principais funcionalidades do Flow Designer</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>fluxo_de_exemplo</internal_name>
+        <label_cache>[{"name":"cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"3bdd6771-5792-43b6-a9ef-2fe762368f06":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.dab1e3ce8304f210d1869cc0deaad371}}","label":"Gestão de Compras - Administradores","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e":["approval_conditions"]}},{"name":"{{static.0a826bf03710200044e0bfc8bcbe5d7a}}","label":"Adela Cervantsz","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e":["approval_conditions"]}},{"name":"{{static.a8f98bb0eb32010045e1a5115206fe3a}}","label":"Abraham Lincoln","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e":["approval_conditions"]}},{"name":"{{static.b282abf03710200044e0bfc8bcbe5d28}}","label":"Allan Schwantd","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e":["approval_conditions"]}},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Tipo de Custo Record","reference":"x_793608_gestao_0_tipo_de_custo","reference_display":"Tipo de Custo","type":"reference","base_type":"reference","usedInstances":{"146448ce-3749-4608-924c-86e740a600eb":["record"],"cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e":["record"],"920893df-14d8-46f1-8297-d8996c62f406":["record"],"368cd913-b10e-4a0f-be91-64cf5c1db75d":["record"]},"attributes":{}},{"name":"Created or Updated_1.current.sys_created_by","label":"Trigger - Record Created or Updated➛Tipo de Custo Record➛Created by","reference":"","reference_display":"Created by","type":"string","base_type":"string","parent_table_name":"x_793608_gestao_0_tipo_de_custo","column_name":"sys_created_by","usedInstances":{"146448ce-3749-4608-924c-86e740a600eb":["descricao"]}}]</label_cache>
+        <master_snapshot>933eaa0383c43210d1869cc0deaad3b5</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Fluxo de Exemplo</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>eae2fe8783c43210d1869cc0deaad335</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 12:57:57</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>cb38e2c783843210d1869cc0deaad371</sys_id>
+        <sys_mod_count>57</sys_mod_count>
+        <sys_name>Fluxo de Exemplo</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Gestao de Compras" source="x_793608_gestao_0">550285e183403610d1869cc0deaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name>sys_hub_flow_cb38e2c783843210d1869cc0deaad371</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 14:11:32</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record display_value="Created 2025-09-22 07:11:32">b819fe8f83c43210d1869cc0deaad3b3</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=cb38e2c783843210d1869cc0deaad371"/>
+    <sys_variable_value action="delete_multiple" query="document_key=cb38e2c783843210d1869cc0deaad371"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_793608_gestao_0_tipo_de_custo">descricaoISNOTEMPTY<item endquery="false" field="descricao" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:44:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>eae2fe8783c43210d1869cc0deaad335</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:36</sys_updated_on>
+        <table>x_793608_gestao_0_tipo_de_custo</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>cb38e2c783843210d1869cc0deaad371</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:44:36</sys_created_on>
+        <sys_id>a2e2fe8783c43210d1869cc0deaad336</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 14:11:31</sys_updated_on>
+        <trigger display_value="">eae2fe8783c43210d1869cc0deaad335</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=cb38e2c783843210d1869cc0deaad371^sys_idNOT INa2e2fe8783c43210d1869cc0deaad336"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=cb38e2c783843210d1869cc0deaad371"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=cb38e2c783843210d1869cc0deaad371^sys_idNOT IN8338e2c783843210d1869cc0deaad374"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>cb38e2c783843210d1869cc0deaad371</id>
+        <name>Fluxo de Exemplo</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 12:57:57</sys_created_on>
+        <sys_id>8338e2c783843210d1869cc0deaad374</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 12:57:57</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=8338e2c783843210d1869cc0deaad374"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=cb38e2c783843210d1869cc0deaad371^sys_idNOT IN9b3e6a0383c43210d1869cc0deaad357,bb98664b83843210d1869cc0deaad3b6,ef98664b83843210d1869cc0deaad389"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Fluxo de Exemplo">cb38e2c783843210d1869cc0deaad371</model>
+        <model_id>cb38e2c783843210d1869cc0deaad371</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_cb38e2c783843210d1869cc0deaad371</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:24:10</sys_created_on>
+        <sys_id>9b3e6a0383c43210d1869cc0deaad357</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:24:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9b3e6a0383c43210d1869cc0deaad357"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Fluxo de Exemplo">cb38e2c783843210d1869cc0deaad371</model>
+        <model_id>cb38e2c783843210d1869cc0deaad371</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_cb38e2c783843210d1869cc0deaad371</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 12:59:38</sys_created_on>
+        <sys_id>bb98664b83843210d1869cc0deaad3b6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:24:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=bb98664b83843210d1869cc0deaad3b6"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Fluxo de Exemplo">cb38e2c783843210d1869cc0deaad371</model>
+        <model_id>cb38e2c783843210d1869cc0deaad371</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_cb38e2c783843210d1869cc0deaad371</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 12:59:38</sys_created_on>
+        <sys_id>ef98664b83843210d1869cc0deaad389</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:24:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ef98664b83843210d1869cc0deaad389"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=cb38e2c783843210d1869cc0deaad371"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cb38e2c783843210d1869cc0deaad371"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=cb38e2c783843210d1869cc0deaad371^sys_idNOT INd039628b83843210d1869cc0deaad328"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment>A cada registro criado ou atualizado  com descrição na tabela Tipo de Custo</comment>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">cb38e2c783843210d1869cc0deaad371</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:02:07</sys_created_on>
+        <sys_id>d039628b83843210d1869cc0deaad328</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:15</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=cb38e2c783843210d1869cc0deaad371^sys_idNOT IN033b2ac783843210d1869cc0deaad3a6,1dc1f24783c43210d1869cc0deaad322,9b5fe28383c43210d1869cc0deaad304,d672fe4783c43210d1869cc0deaad369"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Atualiza o campo "Descrição" com um texto.</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">cb38e2c783843210d1869cc0deaad371</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:11:04</sys_created_on>
+        <sys_id>033b2ac783843210d1869cc0deaad3a6</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:45:13</sys_updated_on>
+        <ui_id>146448ce-3749-4608-924c-86e740a600eb</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VV3U7bMBh9FcvXVZQ00EHvplaVJjGQgHHDkOXYX4slJ878U+iqPtCeYy+2L4nTVhQxkLgYWq/q78c+5/g78e2aKknH9Ahkmp1mI5FneT5M0+HJUVaM8iIbypwDZHRAK14CVloQxkpcL7kOTWC9nljgHiQxlnyrZfOXZYkI1kLlNxsslcrVmq9uYgdGxL3SEvN0fHs3oDW3uLkHS8frJ6nXotO8AI2llz28p3D9qm7W0ohQIi6m+uBZ7JzGDPkyxQw2NXCydEDh0UMlAYHMuXYwoCWvkKWxKzr2NmAA+cuLSq+2Ffeq8h3Rkj869RNPPkqbujkgMxFF2C5ZFKgLz6fc8yvcWfhgt3oZJcB1mkiY86D9ZD/WFVzUXpmqa/G80H230aGszjtF6HaDvfsIDkFA3fBskHe05lf35uGyBzlTVStJpKiN4Hq74t5bVQTfwFlT0NBqXPK6VtWC1dYsVduMUMpkoXGRzLV5wDOdWlQJFw3uBFXlyQzj0zZ8w61qSHzFbbB5M6Bu5SaaO7ejghqyH6FB0hGLFFirQisBayehaRZW1f4zHrWECHwziPNfHL80YeJ0N1B7e+488Mg+neaj9IQtwHluWMq8qg2yYyI4bw4tcI1pIoFMYvptfngF2t4P1+0UPI8+WuIgdrbfS867RDTE8bsZ4uQjGSLS+PCO+JsP0uGLX9q9SWpH3+15AIHjxoKb7yFNczkziuCaS0NCSSqzNMTCQjlv28H30QCtPxJyEWstxpyHXenvX+TlByZBBZjoClix2mySQ7f9S9De5vRX3Efv9JkCLd0zF9TbHErUxAPrLuyJ1WOS3MTk9v17N79no7T9fSDX/zfP4N0ftdmXUwgKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=033b2ac783843210d1869cc0deaad3a6"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Aprovado</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">cb38e2c783843210d1869cc0deaad371</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>3bdd6771-5792-43b6-a9ef-2fe762368f06</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:39:36</sys_created_on>
+        <sys_id>1dc1f24783c43210d1869cc0deaad322</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:45:13</sys_updated_on>
+        <ui_id>920893df-14d8-46f1-8297-d8996c62f406</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K5GfEUoIZcBbBUKa1LVS2/WlqyxjX8CSE2e2Q2GI/77rxAFEaUelvqDlCd8vn3NyD3neECnIkHRBxMkg6fE0SdNOHHf63WTaS6dJR6QMICEtkrMMsNIA10bgeclU6QObzcgAcyAibaKfhfA/adLmpTGQu+0WS4W0hWLrp9CBEb6QSmCeDJ9fWqRgBoc7MGS4OUqdi06xKSgsvW/gHcN168KfheZlhriobII3oXMcMtH3MWawycNJ4haBlYNcAAKZMWWhRTKWI0tt1mToTIkB5C/ucrXeVSxk7mqiGVtZ+Qdv7sa+bgbIjAcRdkcaBKrDszFz7AEnc1eanV5acrC1JgJmrFRudBirC+4KJ3Vetzg2VU23VmWW39aKkN2Ag/dRWgQBhefpkde0Zg8L/XrfgJzIvJIkUFSaM7U7MeeMnJbOw9kQUFBpnLGikPmcFkYvZdWMULL2XOGhPVP6Fe+0cp63Gfe426gqa08wPq7CT8xIT+IHjsHmbYvYtR0pZu2eCmpIf5ceSU0sUKCVCpUEtNoE38yNLNw1XrWEAHzbCvs/vfpow/hgv1AHM/ceWNFvg7QX9+kcrGOaxtTJQiM7ykvr9FsLPGI6EhCNQvpzfjgDbeOHx2oLTqMPlngTuznsjW7rRDDE1ZcZon9Jhgg0Lt4R//JB3Pnwn/Zgk6rVtwceQOA4mDP9q4zjVFx7ikyc2P33Cz/ngjOwNi6YSFDCngDfWAAyROiA1mSObBCS0VNI7r4NX+aFpBdXzwU54r/5RLz8BWaVLNAkCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1dc1f24783c43210d1869cc0deaad322"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">cb38e2c783843210d1869cc0deaad371</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:29:06</sys_created_on>
+        <sys_id>9b5fe28383c43210d1869cc0deaad304</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:45:13</sys_updated_on>
+        <ui_id>cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y0W7iOBT9FeRnyjoEQuCtKupqVrszUtuZl1JFxr6hHpkkEzudshH/PjexQxhoGbqiD93OS1Xf6+uce3KOHXNbEinIhIzCuA/jcZ/OPUp9SsMhp6EPc38UjHzGKemShC0BZ+bA01zg+IGpogqU5UUOzIDopHnncyaqfyOvx4s8h8Ss1zhVSJ0ptvriKjDC76USmCeT27suyViOixvIyaTcSR2LTrE5KJx61cDbhWtWWTUWKS+WiCuSTfBvVzl1mc6HKWawqIJDuwQeDSQCEEfMlIYuWbIEm0zzFZmYvMAAti8+JWq1mXEvE2P7XLJHLf/FB/v9al4M2Bh3HGyGkePHhuMpM+waV+amyDd0pZKDtpQIiFmhzMV2zE74lBmZJrbEsLlqqlNVLJOPlhCyWWDrdRQaQUBW9Vkht23F1/fp96sG5KVMakZciyrlTG1GzJhczgtTwSkJKKgpXrIsk8kiyvL0QdbFCGXZWygc9GKVfsdnarlIeoxXuHvIKutdYnxah7+wXFZN/IPLYPG6S/RKXyimddsKchh9KyoktjHXQlSzYCmo6nguM3OOT3kAh3nddcqf84Pa4q2U7HKt8B+j0dgPaBgtQBuWRjQyMkuxp4gX2qT7ur/BdEdA58KlX2aCI4A2JrhxSHeAOwvUw6jO/eyAuqzz0SacAbzDBnCR1gFWOk8YIKRvyACurTfvgF+JHwaBP8Q/o9inXt+jIQRhyMeU8TAIhgO/1RAiwB6YivBVa1y7tcEJ9vcjYDTSPnc4OlcNjmcBOrlrfDHJYkfq103Qybz/Qpk/v9F7wXsSeiFvdli2kT2eX8cR1eM+J/JbAR8qHQX9eTCmoTgTMZ2fDUJ/eMY40DMIvCEMRcCHnv8KLqLeoZ1ZhE+INJagxGlNdASKPRNdOhjPwXMWqodPnRh1/c6JcTorhZS+JS+9p68mflBssHVwfE2LPHkdxR8BolH8XxbFruB3wf0Xvfu/9f7/1/tgeFBqWx/bmz2Up4mQFWK9pXq784K+gq/AjT5PVn/eliVeH4zk2NncA59D6NNBjJ9BwguDMedUAGPCH3nr9d2+a06w4stcdwQVm8t4oUD/ihrnufb7zRVt+6796nNJ573Bqa7nb8x67+V+wg9qLR632hIFEsTM9v28nBELe0YmM5KkCcxId0aqWVElrjqMMxDcJlHHynK9tpEiZ24Bb2vYVgu20vVMze9BoDbr6E+RqDaDi5/ix7AjOGn8Ny2gM7Wk7NPUXI8anJYXuXfmXbsJ9Up/3Mjts294srNv8Nt+p7gMRc02Wh1suPud0JN3PwC2BhaCLBYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9b5fe28383c43210d1869cc0deaad304"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Reprovado</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">cb38e2c783843210d1869cc0deaad371</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>40d82d52-9c8a-46e2-8b14-ae174b794369</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:42:41</sys_created_on>
+        <sys_id>d672fe4783c43210d1869cc0deaad369</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:45:13</sys_updated_on>
+        <ui_id>368cd913-b10e-4a0f-be91-64cf5c1db75d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K5GfUZSQllHeKhDSpK6V2q4vXWU59gUsOXFmO7QM8d93nTgB0Yq1Ul+q5QnfL59zcg953BIpyIScgUjSi3TEszTLhkkyHJ+l+SjL06HIGEBKBqRkBWClAa6NwPOaqdoHttupAeZARNpEPyvhf9I05rUxULrdDkuFtJVim4fQgRG+kkpgnkwenwakYgaHOzBksj1KvRedYjkoLL3t4B3DdZvKn4XmdYG4qOyCV6FzFjLR9xlmsMnDSZMBgRcHpQAEsmDKwoAUrESW2mzIxJkaA8hf3JRq01esZOlaogV7sfIP3nyW+LoFIDMeROiPNAjUhhcz5tgdTuauNr1eWnKwrSYCFqxWbnoYawtuKid12bY4lquuW6u6KK9bRUg/4OB91BZBQOV5euQtrcXdSj/fdiDnsmwkCRSV5kz1J+ackXntPJwtAQWNxgWrKlkuaWX0WjbNCKWIlwoP8ULpZ7zTymUZM+5xx6gqi+cYnzXhB2akJ/EDx2DzbkDsxk4Vs3ZPBTWkv2uPpCUWKNBGhUYC2myCb+ZGVu4Sr1pDAL4bhP3Pz09tGL/YL9TBzL0HXui3i2yUjOkSrGOaJtTJSiM7ymvr9GsL3GM6EhBNQ/pjfngH2s4P980WvI0+WOJV7OqwN7puE8EQ559miPFXMkSg8eUd8S8fJMOT/7QHm9Ssvj3wAALHwZzpX3WSZOIWPEcm3lj+E5Uf88E70HY+mEtQwr4BvzMBFAjRAW3pHBkhJKOHkOy/Dp/mhnSUNM8X8sR/85F4+gv/XRvqJgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d672fe4783c43210d1869cc0deaad369"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=cb38e2c783843210d1869cc0deaad371"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=cb38e2c783843210d1869cc0deaad371^sys_idNOT IN7361ba0783c43210d1869cc0deaad34b,8b323e4783c43210d1869cc0deaad344"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">11d23e8783c43210d1869cc0deaad38a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">cb38e2c783843210d1869cc0deaad371</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:38:09</sys_created_on>
+        <sys_id>7361ba0783c43210d1869cc0deaad34b</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:34</sys_updated_on>
+        <ui_id>3bdd6771-5792-43b6-a9ef-2fe762368f06</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTW/bMAz9K4PPiSF/pUluwYYCA7YVWItetsKgJToRJkueJSfNgvz3Uf5IiybFhqHH3axHkXyPevQhMK2rW2fvzMpaudbB8tvDJJDaY/R9CDRUGCwDbrSQThqdd8Ak2IJqfWBVN2YLwhAkpK0V7O/PI3wjlWhwqF5DQzUcNsHy8CLk9jXmCgpUVODWNVKvKV0KOpUMymjBI57EsyRmLJ6nUTFLiigWCSAkdG9MfD+SffepQyavqvD9CLdjJ9MITytikwAfHWqB1LoEZXESVKAFONPsT0iDIG60egI2UjsqF/jLj1b+otpxlvmLJZJGjn3wdMyHkfUw3xjJ8ab2BHvEQaGGHG5UW+kvvQ4/bCyhVW4cNiGtpXpYe9KexUCpvN2Y3dex4bXUncAhqAwHdTqBozEUrUPrHwYVVlQor6CuaTi5f03ZJROXKlwrOoSlMjtq6p0TAvfEQ5oRhNeEf+jge2ikV/GZylByT7MAK3neuYzKuYYkHLux5D9bT6gXOEjJ+2nQBcsbWbsV9dniwPo4ObfoM3ceDlzMME2zYrrgkE1TRl8FT+fTFOdXcFXAgjMMiZv3qsqtA4fH4/eWsUT0KDngzNpvVfYt9mIBWZlFLLu8F+ns0l5c2IjXlyH+wzL45/vLXWCM/V+G58sgbd6betDWNf/nXXjwxu872N43Arm0ROTOYx/Hv7oP7MkAkj+Hdqb54SU8YcffdgGsNh8GAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">9dd23e8783c43210d1869cc0deaad38b</block>
+        <comment/>
+        <connected_to>3bdd6771-5792-43b6-a9ef-2fe762368f06</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">cb38e2c783843210d1869cc0deaad371</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:41:38</sys_created_on>
+        <sys_id>8b323e4783c43210d1869cc0deaad344</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:34</sys_updated_on>
+        <ui_id>40d82d52-9c8a-46e2-8b14-ae174b794369</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=cb38e2c783843210d1869cc0deaad371"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=cb38e2c783843210d1869cc0deaad371"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_cb38e2c783843210d1869cc0deaad371</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 12:59:38</sys_created_on>
+        <sys_id>3b98664b83843210d1869cc0deaad3b3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Gestao de Compras" source="x_793608_gestao_0">550285e183403610d1869cc0deaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 12:59:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_cb38e2c783843210d1869cc0deaad371</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:24:10</sys_created_on>
+        <sys_id>973eaa0383c43210d1869cc0deaad35f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Gestao de Compras" source="x_793608_gestao_0">550285e183403610d1869cc0deaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:24:10</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_cb38e2c783843210d1869cc0deaad371</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 12:59:38</sys_created_on>
+        <sys_id>f798664b83843210d1869cc0deaad3c7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Gestao de Compras" source="x_793608_gestao_0">550285e183403610d1869cc0deaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 12:59:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_cb38e2c783843210d1869cc0deaad371"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_cb38e2c783843210d1869cc0deaad371"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=firefox,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Fluxo criado para exemplificar as principais funcionalidades do Flow Designer</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>fluxo_de_exemplo</internal_name>
+        <label_cache>[{"name":"cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"3bdd6771-5792-43b6-a9ef-2fe762368f06":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.dab1e3ce8304f210d1869cc0deaad371}}","label":"Gestão de Compras - Administradores","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e":["approval_conditions"]}},{"name":"{{static.0a826bf03710200044e0bfc8bcbe5d7a}}","label":"Adela Cervantsz","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e":["approval_conditions"]}},{"name":"{{static.a8f98bb0eb32010045e1a5115206fe3a}}","label":"Abraham Lincoln","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e":["approval_conditions"]}},{"name":"{{static.b282abf03710200044e0bfc8bcbe5d28}}","label":"Allan Schwantd","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e":["approval_conditions"]}},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Tipo de Custo Record","reference":"x_793608_gestao_0_tipo_de_custo","reference_display":"Tipo de Custo","type":"reference","base_type":"reference","usedInstances":{"146448ce-3749-4608-924c-86e740a600eb":["record"],"cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e":["record"],"920893df-14d8-46f1-8297-d8996c62f406":["record"],"368cd913-b10e-4a0f-be91-64cf5c1db75d":["record"]},"attributes":{}},{"name":"Created or Updated_1.current.sys_created_by","label":"Trigger - Record Created or Updated➛Tipo de Custo Record➛Created by","reference":"","reference_display":"Created by","type":"string","base_type":"string","parent_table_name":"x_793608_gestao_0_tipo_de_custo","column_name":"sys_created_by","usedInstances":{"146448ce-3749-4608-924c-86e740a600eb":["descricao"]}}]</label_cache>
+        <master>true</master>
+        <name>Fluxo de Exemplo</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Fluxo de Exemplo">cb38e2c783843210d1869cc0deaad371</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:24:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>933eaa0383c43210d1869cc0deaad3b5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:35</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=933eaa0383c43210d1869cc0deaad3b5"/>
+    <sys_variable_value action="delete_multiple" query="document_key=933eaa0383c43210d1869cc0deaad3b5"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=933eaa0383c43210d1869cc0deaad3b5"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=933eaa0383c43210d1869cc0deaad3b5^sys_idNOT INd33eaa0383c43210d1869cc0deaad3c2"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>933eaa0383c43210d1869cc0deaad3b5</id>
+        <name>Fluxo de Exemplo</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:24:11</sys_created_on>
+        <sys_id>d33eaa0383c43210d1869cc0deaad3c2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:24:11</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=d33eaa0383c43210d1869cc0deaad3c2"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=933eaa0383c43210d1869cc0deaad3b5^sys_idNOT IN133eaa0383c43210d1869cc0deaad3c3,933eaa0383c43210d1869cc0deaad3ce,e73eaa0383c43210d1869cc0deaad3d5"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Fluxo de Exemplo">933eaa0383c43210d1869cc0deaad3b5</model>
+        <model_id>933eaa0383c43210d1869cc0deaad3b5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_933eaa0383c43210d1869cc0deaad3b5</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:24:11</sys_created_on>
+        <sys_id>133eaa0383c43210d1869cc0deaad3c3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=133eaa0383c43210d1869cc0deaad3c3"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Fluxo de Exemplo">933eaa0383c43210d1869cc0deaad3b5</model>
+        <model_id>933eaa0383c43210d1869cc0deaad3b5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_933eaa0383c43210d1869cc0deaad3b5</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:24:11</sys_created_on>
+        <sys_id>933eaa0383c43210d1869cc0deaad3ce</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=933eaa0383c43210d1869cc0deaad3ce"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Fluxo de Exemplo">933eaa0383c43210d1869cc0deaad3b5</model>
+        <model_id>933eaa0383c43210d1869cc0deaad3b5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_933eaa0383c43210d1869cc0deaad3b5</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:24:11</sys_created_on>
+        <sys_id>e73eaa0383c43210d1869cc0deaad3d5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e73eaa0383c43210d1869cc0deaad3d5"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=933eaa0383c43210d1869cc0deaad3b5"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=933eaa0383c43210d1869cc0deaad3b5"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=933eaa0383c43210d1869cc0deaad3b5^sys_idNOT INe33eaa0383c43210d1869cc0deaad3e3"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment>A cada registro criado ou atualizado  com descrição na tabela Tipo de Custo</comment>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">933eaa0383c43210d1869cc0deaad3b5</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:24:12</sys_created_on>
+        <sys_id>e33eaa0383c43210d1869cc0deaad3e3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:35</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=933eaa0383c43210d1869cc0deaad3b5^sys_idNOT IN273eaa0383c43210d1869cc0deaad3e1,86e2be8783c43210d1869cc0deaad3fb,8ee2be8783c43210d1869cc0deaad3fa,cee2be8783c43210d1869cc0deaad3f9"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Atualiza o campo "Descrição" com um texto.</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">933eaa0383c43210d1869cc0deaad3b5</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:24:12</sys_created_on>
+        <sys_id>273eaa0383c43210d1869cc0deaad3e1</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:24:12</sys_updated_on>
+        <ui_id>146448ce-3749-4608-924c-86e740a600eb</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VV3U7bMBh9FcvXVZQ00EHvplaVJjGQgHHDkOXYX4slJ878U+iqPtCeYy+2L4nTVhQxkLgYWq/q78c+5/g78e2aKknH9Ahkmp1mI5FneT5M0+HJUVaM8iIbypwDZHRAK14CVloQxkpcL7kOTWC9nljgHiQxlnyrZfOXZYkI1kLlNxsslcrVmq9uYgdGxL3SEvN0fHs3oDW3uLkHS8frJ6nXotO8AI2llz28p3D9qm7W0ohQIi6m+uBZ7JzGDPkyxQw2NXCydEDh0UMlAYHMuXYwoCWvkKWxKzr2NmAA+cuLSq+2Ffeq8h3Rkj869RNPPkqbujkgMxFF2C5ZFKgLz6fc8yvcWfhgt3oZJcB1mkiY86D9ZD/WFVzUXpmqa/G80H230aGszjtF6HaDvfsIDkFA3fBskHe05lf35uGyBzlTVStJpKiN4Hq74t5bVQTfwFlT0NBqXPK6VtWC1dYsVduMUMpkoXGRzLV5wDOdWlQJFw3uBFXlyQzj0zZ8w61qSHzFbbB5M6Bu5SaaO7ejghqyH6FB0hGLFFirQisBayehaRZW1f4zHrWECHwziPNfHL80YeJ0N1B7e+488Mg+neaj9IQtwHluWMq8qg2yYyI4bw4tcI1pIoFMYvptfngF2t4P1+0UPI8+WuIgdrbfS867RDTE8bsZ4uQjGSLS+PCO+JsP0uGLX9q9SWpH3+15AIHjxoKb7yFNczkziuCaS0NCSSqzNMTCQjlv28H30QCtPxJyEWstxpyHXenvX+TlByZBBZjoClix2mySQ7f9S9De5vRX3Efv9JkCLd0zF9TbHErUxAPrLuyJ1WOS3MTk9v17N79no7T9fSDX/zfP4N0ftdmXUwgKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=273eaa0383c43210d1869cc0deaad3e1"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Reprovado</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">933eaa0383c43210d1869cc0deaad3b5</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>40d82d52-9c8a-46e2-8b14-ae174b794369</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:44:35</sys_created_on>
+        <sys_id>86e2be8783c43210d1869cc0deaad3fb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:35</sys_updated_on>
+        <ui_id>368cd913-b10e-4a0f-be91-64cf5c1db75d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K5GfUZSQllHeKhDSpK6V2q4vXWU59gUsOXFmO7QM8d93nTgB0Yq1Ul+q5QnfL59zcg953BIpyIScgUjSi3TEszTLhkkyHJ+l+SjL06HIGEBKBqRkBWClAa6NwPOaqdoHttupAeZARNpEPyvhf9I05rUxULrdDkuFtJVim4fQgRG+kkpgnkwenwakYgaHOzBksj1KvRedYjkoLL3t4B3DdZvKn4XmdYG4qOyCV6FzFjLR9xlmsMnDSZMBgRcHpQAEsmDKwoAUrESW2mzIxJkaA8hf3JRq01esZOlaogV7sfIP3nyW+LoFIDMeROiPNAjUhhcz5tgdTuauNr1eWnKwrSYCFqxWbnoYawtuKid12bY4lquuW6u6KK9bRUg/4OB91BZBQOV5euQtrcXdSj/fdiDnsmwkCRSV5kz1J+ackXntPJwtAQWNxgWrKlkuaWX0WjbNCKWIlwoP8ULpZ7zTymUZM+5xx6gqi+cYnzXhB2akJ/EDx2DzbkDsxk4Vs3ZPBTWkv2uPpCUWKNBGhUYC2myCb+ZGVu4Sr1pDAL4bhP3Pz09tGL/YL9TBzL0HXui3i2yUjOkSrGOaJtTJSiM7ymvr9GsL3GM6EhBNQ/pjfngH2s4P980WvI0+WOJV7OqwN7puE8EQ559miPFXMkSg8eUd8S8fJMOT/7QHm9Ssvj3wAALHwZzpX3WSZOIWPEcm3lj+E5Uf88E70HY+mEtQwr4BvzMBFAjRAW3pHBkhJKOHkOy/Dp/mhnSUNM8X8sR/85F4+gv/XRvqJgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=86e2be8783c43210d1869cc0deaad3fb"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Aprovado</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">933eaa0383c43210d1869cc0deaad3b5</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>3bdd6771-5792-43b6-a9ef-2fe762368f06</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:44:35</sys_created_on>
+        <sys_id>8ee2be8783c43210d1869cc0deaad3fa</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:35</sys_updated_on>
+        <ui_id>920893df-14d8-46f1-8297-d8996c62f406</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K5GfEUoIZcBbBUKa1LVS2/WlqyxjX8CSE2e2Q2GI/77rxAFEaUelvqDlCd8vn3NyD3neECnIkHRBxMkg6fE0SdNOHHf63WTaS6dJR6QMICEtkrMMsNIA10bgeclU6QObzcgAcyAibaKfhfA/adLmpTGQu+0WS4W0hWLrp9CBEb6QSmCeDJ9fWqRgBoc7MGS4OUqdi06xKSgsvW/gHcN168KfheZlhriobII3oXMcMtH3MWawycNJ4haBlYNcAAKZMWWhRTKWI0tt1mToTIkB5C/ucrXeVSxk7mqiGVtZ+Qdv7sa+bgbIjAcRdkcaBKrDszFz7AEnc1eanV5acrC1JgJmrFRudBirC+4KJ3Vetzg2VU23VmWW39aKkN2Ag/dRWgQBhefpkde0Zg8L/XrfgJzIvJIkUFSaM7U7MeeMnJbOw9kQUFBpnLGikPmcFkYvZdWMULL2XOGhPVP6Fe+0cp63Gfe426gqa08wPq7CT8xIT+IHjsHmbYvYtR0pZu2eCmpIf5ceSU0sUKCVCpUEtNoE38yNLNw1XrWEAHzbCvs/vfpow/hgv1AHM/ceWNFvg7QX9+kcrGOaxtTJQiM7ykvr9FsLPGI6EhCNQvpzfjgDbeOHx2oLTqMPlngTuznsjW7rRDDE1ZcZon9Jhgg0Lt4R//JB3Pnwn/Zgk6rVtwceQOA4mDP9q4zjVFx7ikyc2P33Cz/ngjOwNi6YSFDCngDfWAAyROiA1mSObBCS0VNI7r4NX+aFpBdXzwU54r/5RLz8BWaVLNAkCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8ee2be8783c43210d1869cc0deaad3fa"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">933eaa0383c43210d1869cc0deaad3b5</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:44:35</sys_created_on>
+        <sys_id>cee2be8783c43210d1869cc0deaad3f9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:35</sys_updated_on>
+        <ui_id>cd6e445b-9ca5-405b-bc48-4e87a7ba9c0e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y0W7iOBT9FeRnyjoEQuCtKupqVrszUtuZl1JFxr6hHpkkEzudshH/PjexQxhoGbqiD93OS1Xf6+uce3KOHXNbEinIhIzCuA/jcZ/OPUp9SsMhp6EPc38UjHzGKemShC0BZ+bA01zg+IGpogqU5UUOzIDopHnncyaqfyOvx4s8h8Ss1zhVSJ0ptvriKjDC76USmCeT27suyViOixvIyaTcSR2LTrE5KJx61cDbhWtWWTUWKS+WiCuSTfBvVzl1mc6HKWawqIJDuwQeDSQCEEfMlIYuWbIEm0zzFZmYvMAAti8+JWq1mXEvE2P7XLJHLf/FB/v9al4M2Bh3HGyGkePHhuMpM+waV+amyDd0pZKDtpQIiFmhzMV2zE74lBmZJrbEsLlqqlNVLJOPlhCyWWDrdRQaQUBW9Vkht23F1/fp96sG5KVMakZciyrlTG1GzJhczgtTwSkJKKgpXrIsk8kiyvL0QdbFCGXZWygc9GKVfsdnarlIeoxXuHvIKutdYnxah7+wXFZN/IPLYPG6S/RKXyimddsKchh9KyoktjHXQlSzYCmo6nguM3OOT3kAh3nddcqf84Pa4q2U7HKt8B+j0dgPaBgtQBuWRjQyMkuxp4gX2qT7ur/BdEdA58KlX2aCI4A2JrhxSHeAOwvUw6jO/eyAuqzz0SacAbzDBnCR1gFWOk8YIKRvyACurTfvgF+JHwaBP8Q/o9inXt+jIQRhyMeU8TAIhgO/1RAiwB6YivBVa1y7tcEJ9vcjYDTSPnc4OlcNjmcBOrlrfDHJYkfq103Qybz/Qpk/v9F7wXsSeiFvdli2kT2eX8cR1eM+J/JbAR8qHQX9eTCmoTgTMZ2fDUJ/eMY40DMIvCEMRcCHnv8KLqLeoZ1ZhE+INJagxGlNdASKPRNdOhjPwXMWqodPnRh1/c6JcTorhZS+JS+9p68mflBssHVwfE2LPHkdxR8BolH8XxbFruB3wf0Xvfu/9f7/1/tgeFBqWx/bmz2Up4mQFWK9pXq784K+gq/AjT5PVn/eliVeH4zk2NncA59D6NNBjJ9BwguDMedUAGPCH3nr9d2+a06w4stcdwQVm8t4oUD/ihrnufb7zRVt+6796nNJ573Bqa7nb8x67+V+wg9qLR632hIFEsTM9v28nBELe0YmM5KkCcxId0aqWVElrjqMMxDcJlHHynK9tpEiZ24Bb2vYVgu20vVMze9BoDbr6E+RqDaDi5/ix7AjOGn8Ny2gM7Wk7NPUXI8anJYXuXfmXbsJ9Up/3Mjts294srNv8Nt+p7gMRc02Wh1suPud0JN3PwC2BhaCLBYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cee2be8783c43210d1869cc0deaad3f9"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=933eaa0383c43210d1869cc0deaad3b5"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=933eaa0383c43210d1869cc0deaad3b5^sys_idNOT IN86e2be8783c43210d1869cc0deaad3fc,cae2be8783c43210d1869cc0deaad3fd"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">11d23e8783c43210d1869cc0deaad38a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">933eaa0383c43210d1869cc0deaad3b5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:44:35</sys_created_on>
+        <sys_id>86e2be8783c43210d1869cc0deaad3fc</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:35</sys_updated_on>
+        <ui_id>3bdd6771-5792-43b6-a9ef-2fe762368f06</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnWdDTsX0zHAQokDZAE+TSBsKKpGKilKiKlB1X8L93KUq2Ebtog+bYmznLXc6MduCOqNbUrdEPaqm1eK7I4uuTR0RlMfzdkQpKThaEqooJI1SV9YBHNiBbW1jWjdoAUwgxoWsJu8fzCl0LyRo+TK+hwRmGN2TRvSoJho1FAEU4pyGNo2kcBUE0S8J8GudhxGLgEONACTmXeHU10vpw2yPeb/maXW1xbRpRPQ/n22HK/QiqhllWYeAR/mJ4xTjyKUBq7pESKgZGNbsD0nBgd5U8AmtRGRxH7OUXLX7ig1Ga2osFR4mUu+LhmA2OObi4BgNIpaWmbYardK0E5dqZw3gBrTSrU8xduKutVNdiIJdjt5JtWX12jpDDgPEDIdJqJMFrq9RSH3QU92u1/TKyvBFV78pQlIqCPJzAoHd5ayyfjnDJSxyUlVDX6GhmN0D0zcil9J8lHvxCqi0+arfNB2qJ+2gs+DeIX/fwIzTCqviEY7DZ0cxBC5r1m4nj0CZO9h7RO72SoPVRJLqb/WgtRSd5EJc5f2wLbURtlvjyhg869t75op/seNdRNuVJkuaTOYV0kgT4K6fJbJLw2RVc5TCnAfeRrd14mWkDhu/339ogiJlDcZHOAvJeY9+WrjmkRRoG6eV0JdNL6bqQqzdGKvpDpOz3/MtEBUHwP1L/HCmhMxeEQVv/+Dsm6snGx7158JoKjdQeLPZx/IexhR0ul6Cn0FY1362oI7b/BXJW3marBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">9dd23e8783c43210d1869cc0deaad38b</block>
+        <comment/>
+        <connected_to>3bdd6771-5792-43b6-a9ef-2fe762368f06</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Fluxo de Exemplo">933eaa0383c43210d1869cc0deaad3b5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:44:35</sys_created_on>
+        <sys_id>cae2be8783c43210d1869cc0deaad3fd</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:35</sys_updated_on>
+        <ui_id>40d82d52-9c8a-46e2-8b14-ae174b794369</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=933eaa0383c43210d1869cc0deaad3b5"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=933eaa0383c43210d1869cc0deaad3b5"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_933eaa0383c43210d1869cc0deaad3b5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:24:11</sys_created_on>
+        <sys_id>2f3eaa0383c43210d1869cc0deaad3d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Gestao de Compras" source="x_793608_gestao_0">550285e183403610d1869cc0deaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:24:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_933eaa0383c43210d1869cc0deaad3b5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:24:11</sys_created_on>
+        <sys_id>af3eaa0383c43210d1869cc0deaad3d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Gestao de Compras" source="x_793608_gestao_0">550285e183403610d1869cc0deaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:24:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_933eaa0383c43210d1869cc0deaad3b5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:24:11</sys_created_on>
+        <sys_id>d73eaa0383c43210d1869cc0deaad3cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Gestao de Compras" source="x_793608_gestao_0">550285e183403610d1869cc0deaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:24:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_933eaa0383c43210d1869cc0deaad3b5"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_933eaa0383c43210d1869cc0deaad3b5"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>cb38e2c783843210d1869cc0deaad371</sys_id>
+        <latest_snapshot>933eaa0383c43210d1869cc0deaad3b5</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch1-08-20-2025_09-08-2025_1328.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=cb38e2c783843210d1869cc0deaad371^sys_idNOT IN2b3eaa0383c43210d1869cc0deaad3eb"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"2b3eaa0383c43210d1869cc0deaad3eb","name":"plan","plan_signature":null}}</plan>
+        <plan_id>cb38e2c783843210d1869cc0deaad371</plan_id>
+        <snapshot>5303b2c783c43210d1869cc0deaad3bc</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 13:24:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2b3eaa0383c43210d1869cc0deaad3eb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 13:44:36</sys_updated_on>
+        <trigger display_value="">eae2fe8783c43210d1869cc0deaad335</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=cb38e2c783843210d1869cc0deaad371"/>
+</record_update>
