@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">de34d4eb83c0b210d1869cc0deaad384</canvas>
+        <component display_value="Rich text">2d56f06d55f46bbd4e79b5e624beb940</component>
+        <component_props>{"html":"&lt;p data-end=\"326\" data-start=\"66\"&gt;&lt;span style=\"font-size: 14pt;\"&gt;&lt;strong&gt;CAPEX (Capital Expenditure):&lt;/strong&gt; S&amp;atilde;o os gastos com bens dur&amp;aacute;veis ou investimentos de longo prazo, como a compra de m&amp;aacute;quinas, equipamentos ou constru&amp;ccedil;&amp;atilde;o de um pr&amp;eacute;dio. Ou seja, &amp;eacute; o dinheiro usado para adquirir ou melhorar ativos que v&amp;atilde;o durar bastante tempo.&lt;/span&gt;&lt;/p&gt;\n&lt;p data-end=\"561\" data-start=\"330\"&gt;&lt;span style=\"font-size: 14pt;\"&gt;&lt;strong&gt;OPEX (Operational Expenditure):&lt;/strong&gt; S&amp;atilde;o os gastos do dia a dia de uma empresa para manter suas opera&amp;ccedil;&amp;otilde;es funcionando, como contas de luz, sal&amp;aacute;rios, aluguel e manuten&amp;ccedil;&amp;atilde;o. Esses custos s&amp;atilde;o recorrentes e geralmente de curto prazo.&lt;/span&gt;&lt;/p&gt;"}</component_props>
+        <h>14</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 12:27:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2154f43b8388f210d1869cc0deaad3a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Gestao de Compras" source="x_793608_gestao_0">550285e183403610d1869cc0deaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name>par_dashboard_widget_2154f43b8388f210d1869cc0deaad3a1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 12:27:01</sys_updated_on>
+        <visualization/>
+        <w>30</w>
+        <widget_props/>
+        <x>18</x>
+        <y>0</y>
+    </par_dashboard_widget>
+</record_update>

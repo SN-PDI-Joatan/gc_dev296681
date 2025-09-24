@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
     <par_dashboard_widget action="INSERT_OR_UPDATE">
         <canvas display_value="">de34d4eb83c0b210d1869cc0deaad384</canvas>
-        <component display_value="Heading">1f6e0643eca7a637e36bd7833549ec9e</component>
-        <component_props>{"variant":"header-primary","label":"Happening Now","wontWrap":false,"hasNoMargin":false,"level":"1","filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props>
-        <h>3</h>
+        <component display_value="Image">15fe506403f8a98575b6df59008ea8f1</component>
+        <component_props>{"src":"/x_793608_gestao_0.jackson-films-FgEngMJ0ocY-unsplash.jpg","sources":[],"fit":"fill","position":"center center","alt":"","configAria":"{\"link\":{}}","supportRtl":false}</component_props>
+        <h>14</h>
         <name/>
         <stored_component/>
         <sys_class_name>par_dashboard_widget</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2025-09-23 15:28:15</sys_created_on>
+        <sys_created_on>2025-09-24 12:27:01</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
-        <sys_id>de34d4eb83c0b210d1869cc0deaad3b4</sys_id>
+        <sys_id>6554f43b8388f210d1869cc0deaad39e</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package display_value="Gestao de Compras" source="x_793608_gestao_0">550285e183403610d1869cc0deaad3c6</sys_package>
         <sys_policy/>
         <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
-        <sys_update_name>par_dashboard_widget_de34d4eb83c0b210d1869cc0deaad3b4</sys_update_name>
+        <sys_update_name>par_dashboard_widget_6554f43b8388f210d1869cc0deaad39e</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-09-23 15:28:15</sys_updated_on>
+        <sys_updated_on>2025-09-24 12:27:01</sys_updated_on>
         <visualization/>
-        <w>47</w>
+        <w>18</w>
         <widget_props/>
         <x>0</x>
         <y>0</y>
